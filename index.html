@@ -61,10 +61,11 @@
 
     /* 2. 사이드바: 왼쪽 벽에 완전히 밀착 */
     .sidebar {
-      flex: 0 0 340px; /* 화면 좌측에 붙일 때는 370px보다 살짝 얇은 340px 정도가 비율이 예쁩니다 */
+      flex: 0 0 370px;
       background: #333;
       color: white;
-      padding: 60px 20px 40px 20px;
+      padding: 40px 20px 30px 20px;
+      line-height: 1.55;
       text-align: center;
       position: sticky;
       top: 0;
@@ -109,7 +110,7 @@
       margin: 10px 0;
       font-family: "STIX Two Text", Georgia, serif;
       font-weight: 500;
-      font-size: 2.2rem;
+      font-size: 2.6rem;
       line-height: 1.2;
       letter-spacing: -0.02em;
     }
@@ -142,7 +143,7 @@
       padding: 10px 20px;
       border-radius: 8px;
       font-weight: bold;
-      font-size: 0.95rem;
+      font-size: 1.15rem;
       transition: background 0.2s ease;
     }
 
@@ -304,9 +305,9 @@
     /* 학사모 아이콘 영역 */
     .edu-icon {
       flex-shrink: 0; /* 글자가 길어져도 아이콘이 찌그러지지 않게 보호 */
-      width: 18px;
-      height: 18px;
-      margin-top: 2px; /* 텍스트 첫 줄(진한 글씨)과 높이를 미세하게 맞춤 */
+      width: 22px;
+      height: 22px;
+      margin-top: 3px; /* 텍스트 첫 줄(진한 글씨)과 높이를 미세하게 맞춤 */
     }
     
     .edu-icon svg {
@@ -325,20 +326,20 @@
     /* 1줄: 학위 (가장 진하게, 흰색) */
     .edu-degree {
       font-weight: bold;
-      font-size: 0.95rem;
+      font-size: 1.2rem;
       color: #ffffff;
     }
 
     /* 2줄: 학교명 (중간 밝기의 회색) */
     .edu-univ {
-      font-size: 0.85rem;
+      font-size: 1.1rem;
       color: #cccccc;
     }
 
     /* 3줄: 기간 (가장 연하고 작게, 어두운 회색) */
     .edu-date {
-      font-size: 0.8rem;
-      color: #999999;
+      font-size: 1.05rem;
+      color: #aaaaaa;
     }
 
     @media (max-width: 768px) {
@@ -490,7 +491,7 @@
         <ul class="rows edu">
           <li><time>2026–now</time><div><h3>Ph.D., Seoul National University (SNU), Seoul, Korea</h3><p>Major: Interdisciplinary Program in Artificial Intelligence (IPAI)</p><p>Advisor: <a href="https://www.youngjoonhong.com/">Youngjoon Hong</a></p></div></li>
           <li><time>2024–2026</time><div><h3>M.S., KAIST, Daejeon, Korea</h3><p>Major: Mathematical Sciences / Minor: Graduate School of Data Science</p><p>Advisors: <a href="https://www.youngjoonhong.com/">Youngjoon Hong</a> (SNU) / <a href="https://haywse.github.io/">Wooseok Ha</a> (KAIST)</p></div></li>
-          <li><time>2020–2023</time><div><h3>B.S., Sungkyunkwan University, Suwon, Korea</h3><p>Major: Mathematics (GPA: 4.12/4.5)</p><p>Magna Cum Laude, Early Graduation</p></div></li>
+          <li><time>2020–2023</time><div><h3>B.S., Sungkyunkwan University, Suwon, Korea</h3><p>Major: Mathematics (GPA: 4.12/4.5)</p><p>Early Graduation, Magna Cum Laude</p></div></li>
         </ul>
       </section>
 
