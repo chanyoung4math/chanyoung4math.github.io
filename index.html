@@ -266,6 +266,12 @@
       white-space: nowrap;
     }
 
+    /* 바로 위 항목과 같은 연도는 화면에서만 숨김 */
+    .rows .same {
+      opacity: 0;
+      user-select: none;
+    }
+
     .main-content .edu h3 {
       font-size: 1.1rem;
     }
@@ -491,11 +497,11 @@
       <section id="talks"><h2>Presentations</h2>
         <ul class="rows">
           <li><time>2026</time><div><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152295">NeurIPS, Sydney</a> <span class="meta">(poster)</span></div></li>
-          <li><time>2026</time><div><a href="https://math.skku.edu/math/community/seminar.do?mode=view&amp;articleNo=228374&amp;article.offset=0&amp;articleLimit=10">Seminar of the Mathematics Department, SKKU</a> <span class="meta">(oral)</span></div></li>
-          <li><time>2026</time><div>KSIAM Fall Conference, Jeju <span class="meta">(poster)</span></div></li>
-          <li><time>2026</time><div>KSIAM A3 Foresight Workshop, Daejeon <span class="meta">(poster)</span></div></li>
+          <li><time class="same">2026</time><div><a href="https://math.skku.edu/math/community/seminar.do?mode=view&amp;articleNo=228374&amp;article.offset=0&amp;articleLimit=10">Seminar of the Mathematics Department, SKKU</a> <span class="meta">(oral)</span></div></li>
+          <li><time class="same">2026</time><div>KSIAM Fall Conference, Jeju <span class="meta">(poster)</span></div></li>
+          <li><time class="same">2026</time><div>KSIAM A3 Foresight Workshop, Daejeon <span class="meta">(poster)</span></div></li>
           <li><time>2025</time><div>Quantum Techniques in Machine Learning, Singapore <span class="meta">(poster)</span></div></li>
-          <li><time>2025</time><div>KAIST Math Graduate Student (KMGS) Seminar, Daejeon <span class="meta">(oral)</span></div></li>
+          <li><time class="same">2025</time><div>KAIST Math Graduate Student (KMGS) Seminar, Daejeon <span class="meta">(oral)</span></div></li>
           <li><time>2024</time><div>KSIAM Spring Conference <span class="meta">(poster)</span></div></li>
         </ul>
       </section>
