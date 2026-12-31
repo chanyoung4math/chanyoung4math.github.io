@@ -169,12 +169,17 @@
     }
     
     .main-content section {
-      margin-bottom: 44px; /* 각 섹션 간의 간격 */
+      margin-bottom: 32px; /* 각 섹션 간의 간격 */
     }
 
+    /* 줄 간격 1.5, 항목 간격 10px을 모든 섹션에 똑같이 적용 */
     .main-content {
       font-size: 17px;
-      line-height: 1.6;
+      line-height: 1.5;
+    }
+
+    .main-content h2 {
+      margin-bottom: 14px;
     }
 
     .main-content ul {
@@ -210,16 +215,14 @@
 
     /* Research */
     .main-content .big {
-      font-family: "STIX Two Text", Georgia, serif;
-      font-size: 1.55rem;
-      line-height: 1.38;
-      letter-spacing: -0.01em;
+      font-size: 1.1rem;
+      font-weight: 600;
     }
 
     .main-content .areas {
       display: grid;
       gap: 10px;
-      margin-top: 22px;
+      margin-top: 10px;
     }
 
     .areas li {
@@ -231,18 +234,14 @@
     /* Publications */
     .main-content .pubs {
       display: grid;
-      gap: 26px;
+      gap: 10px;
     }
 
     .main-content .pubs h3 {
       font-family: "STIX Two Text", Georgia, serif;
       font-weight: 500;
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       line-height: 1.35;
-    }
-
-    .main-content .pubs p {
-      margin-top: 4px;
     }
 
     .me {
@@ -255,10 +254,6 @@
       gap: 10px;
     }
 
-    .main-content .edu {
-      gap: 18px;
-    }
-
     .rows li {
       display: grid;
       grid-template-columns: 105px minmax(0, 1fr);
@@ -269,6 +264,12 @@
       color: #666666;
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
+    }
+
+    /* 바로 위 항목과 같은 연도는 화면에서만 숨김 */
+    .rows .same {
+      opacity: 0;
+      user-select: none;
     }
 
     .main-content .edu h3 {
@@ -424,7 +425,7 @@
           <div class="edu-text">
             <div class="edu-degree">M.S. in Mathematical Sciences</div>
             <div class="edu-univ">KAIST</div>
-            <div class="edu-date">2024 – 2026</div>
+            <div class="edu-date">2024 – Spring 2026</div>
           </div>
         </div>
 
@@ -438,7 +439,7 @@
           <div class="edu-text">
             <div class="edu-degree">B.S. in Mathematics</div>
             <div class="edu-univ">Sungkyunkwan University</div>
-            <div class="edu-date">2020 – 2024</div>
+            <div class="edu-date">2020 – 2023</div>
           </div>
         </div>
       </div>
@@ -467,7 +468,7 @@
     <!-- 우측 메인 컨텐츠 -->
     <main class="main-content">
 
-      <section id="research"><h2>Research</h2>
+      <section id="research"><h2>Research Interests</h2>
         <p class="big">I am interested in applying mathematical approaches to pioneering engineering challenges of the future.</p>
         <ul class="areas">
           <li><b>Scientific machine learning</b><span>Operator learning, PINN</span></li>
@@ -487,40 +488,40 @@
 
       <section id="education"><h2>Education</h2>
         <ul class="rows edu">
-          <li><time>2026–now</time><div><h3>Ph.D., Seoul National University</h3><p>Interdisciplinary Program in Artificial Intelligence. Advisor: <a href="https://www.youngjoonhong.com/">Youngjoon Hong</a></p></div></li>
-          <li><time>2024–2026</time><div><h3>M.S., KAIST</h3><p>Mathematical Sciences, minor in the Graduate School of Data Science. Advisors: <a href="https://www.youngjoonhong.com/">Youngjoon Hong</a> (SNU) and <a href="https://haywse.github.io/">Wooseok Ha</a> (KAIST)</p></div></li>
-          <li><time>2020–2024</time><div><h3>B.S., Sungkyunkwan University</h3><p>Mathematics (GPA 4.12/4.5)</p></div></li>
+          <li><time>2026–now</time><div><h3>Ph.D., Seoul National University (SNU), Seoul, Korea</h3><p>Major: Interdisciplinary Program in Artificial Intelligence (IPAI)</p><p>Advisor: <a href="https://www.youngjoonhong.com/">Youngjoon Hong</a></p></div></li>
+          <li><time>2024–2026</time><div><h3>M.S., KAIST, Daejeon, Korea</h3><p>Major: Mathematical Sciences / Minor: Graduate School of Data Science</p><p>Advisors: <a href="https://www.youngjoonhong.com/">Youngjoon Hong</a> (SNU) / <a href="https://haywse.github.io/">Wooseok Ha</a> (KAIST)</p></div></li>
+          <li><time>2020–2023</time><div><h3>B.S., Sungkyunkwan University, Suwon, Korea</h3><p>Major: Mathematics (GPA: 4.12/4.5)</p><p>Magna Cum Laude, Early Graduation</p></div></li>
         </ul>
       </section>
 
       <section id="talks"><h2>Presentations</h2>
         <ul class="rows">
           <li><time>2026</time><div><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152295">NeurIPS, Sydney</a> <span class="meta">(poster)</span></div></li>
-          <li><time>2026</time><div><a href="https://math.skku.edu/math/community/seminar.do?mode=view&amp;articleNo=228374&amp;article.offset=0&amp;articleLimit=10">Seminar of the Mathematics Department, SKKU</a> <span class="meta">(oral)</span></div></li>
-          <li><time>2026</time><div>KSIAM Fall Conference, Jeju <span class="meta">(poster)</span></div></li>
-          <li><time>2026</time><div>KSIAM A3 Foresight Workshop, Daejeon <span class="meta">(poster)</span></div></li>
-          <li><time>2025</time><div>Quantum Techniques in Machine Learning, Singapore <span class="meta">(poster)</span></div></li>
-          <li><time>2025</time><div>KAIST Math Graduate Student (KMGS) Seminar, Daejeon <span class="meta">(oral)</span></div></li>
-          <li><time>2024</time><div>KSIAM Spring Conference <span class="meta">(poster)</span></div></li>
+          <li><time class="same">2026</time><div><a href="https://math.skku.edu/math/community/seminar.do?mode=view&amp;articleNo=228374&amp;article.offset=0&amp;articleLimit=10">Seminar of the Mathematics Department, SKKU</a> <span class="meta">(oral)</span></div></li>
+          <li><time class="same">2026</time><div><a href="https://ksiam.org/Conference/ConferenceView.asp?AC=0&amp;CODE=CC20260801&amp;B_CATE=BBC1">KSIAM Fall Conference, Jeju</a> <span class="meta">(poster)</span></div></li>
+          <li><time class="same">2026</time><div><a href="https://sites.google.com/view/a3-foresight-workshop-2026/home">KSIAM A3 Foresight Workshop, Daejeon</a> <span class="meta">(poster)</span></div></li>
+          <li><time>2025</time><div><a href="https://events.cqt.sg/qtml2025/poster-sessions/index.html">Quantum Techniques in Machine Learning, Singapore</a> <span class="meta">(poster)</span></div></li>
+          <li><time class="same">2025</time><div>KAIST Math Graduate Student (KMGS) Seminar, Daejeon <span class="meta">(oral)</span></div></li>
+          <li><time>2024</time><div><a href="https://ksiam.org/Conference/ConferenceView.asp?AC=0&amp;CODE=CC20240301&amp;B_CATE=BBC1">KSIAM Spring Conference</a> <span class="meta">(poster)</span></div></li>
         </ul>
       </section>
 
       <section id="grants"><h2>Grants and scholarships</h2>
         <ul class="rows">
-          <li><time>2026–</time><div>SNU AI Fellowship</div></li>
-          <li><time>2024–2025</time><div>NRF Next Generation Researchers Support Program</div></li>
-          <li><time>2024–2025</time><div>Government-Funded TA Scholarships, KAIST</div></li>
+          <li><time>2026–</time><div>SNU AI Fellowship <span class="meta">(Sept. 2026 – present)</span></div></li>
+          <li><time>2024–2025</time><div>NRF Next Generation Researchers Support Program <span class="meta">(Sept. 2024 – Aug. 2025)</span></div></li>
+          <li><time>2024–2025</time><div>Government-Funded TA Scholarships, KAIST <span class="meta">(Feb. 2024 – 2025)</span></div></li>
         </ul>
       </section>
 
       <section id="teaching"><h2>Teaching</h2>
         <ul class="rows">
-          <li><time>2025</time><div>MLSC Lab URP program (winter)</div></li>
-          <li><time>2025</time><div>KMS-NIMS Artificial Intelligence Summer School, TA</div></li>
-          <li><time>2025</time><div>YMC, teaching assistant</div></li>
-          <li><time>2024–2025</time><div>HPC administrator, KAIST</div></li>
-          <li><time>2024</time><div>MAS110 Linear Algebra for Data Science, KAIST (fall)</div></li>
-          <li><time>2024</time><div>MAS250 Probability and Statistics, KAIST (spring)</div></li>
+          <li><time>2025</time><div>MLSC Lab URP program, Winter 2025 <span class="meta">(leading the program)</span></div></li>
+          <li><time>2025</time><div>KMS-NIMS Artificial Intelligence Summer School <span class="meta">(TA)</span></div></li>
+          <li><time>2025</time><div>YMC Teaching Assistant</div></li>
+          <li><time>2024–2025</time><div>HPC Administrator, KAIST <span class="meta">(KAIST TA Scholarships, from Fall 2024)</span></div></li>
+          <li><time>2024</time><div>MAS110: Linear Algebra for Data Science, KAIST <span class="meta">(KAIST TA Scholarships, Fall 2024)</span></div></li>
+          <li><time>2024</time><div>MAS250: Probability and Statistics, KAIST <span class="meta">(KAIST TA Scholarships, Spring 2024)</span></div></li>
         </ul>
       </section>
 
