@@ -5,12 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chanyoung Kim | Homepage</title>
   <style>
+    /* 글꼴: 제목은 STIX Two Text, 본문은 Instrument Sans */
+    @font-face {
+      font-family: "STIX Two Text";
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      src: url("fonts/stix-two-text-latin-400-normal.woff2") format("woff2");
+    }
+
+    @font-face {
+      font-family: "STIX Two Text";
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+      src: url("fonts/stix-two-text-latin-500-normal.woff2") format("woff2");
+    }
+
+    @font-face {
+      font-family: "Instrument Sans";
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      src: url("fonts/instrument-sans-latin-400-normal.woff2") format("woff2");
+    }
+
+    @font-face {
+      font-family: "Instrument Sans";
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+      src: url("fonts/instrument-sans-latin-600-normal.woff2") format("woff2");
+    }
+
     * {
     box-sizing: border-box;
     }
 
     body {
-      font-family: Arial, sans-serif;
+      font-family: "Instrument Sans", Arial, sans-serif;
       margin: 0;
       padding: 0;
       background: #575757;
@@ -74,7 +107,11 @@
 
     .sidebar h1 {
       margin: 10px 0;
-      font-size: 1.8rem;
+      font-family: "STIX Two Text", Georgia, serif;
+      font-weight: 500;
+      font-size: 2.2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
     }
 
     .sidebar p {
@@ -122,17 +159,120 @@
     h2 {
       margin-top: 0;
       border-bottom: 2px solid #575757;
-      padding-bottom: 0px;
+      padding-bottom: 4px;
       color: #333;
-      letter-spacing: 0.5px;
+      font-family: "STIX Two Text", Georgia, serif;
+      font-weight: 500;
+      font-size: 1.8rem;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
     }
     
     .main-content section {
-      margin-bottom: 0px; /* 각 섹션 간의 간격 */
+      margin-bottom: 44px; /* 각 섹션 간의 간격 */
     }
 
-    ul {
-      padding-left: 20px;
+    .main-content {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .main-content ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .main-content a {
+      color: inherit;
+      text-decoration-thickness: 1px;
+      text-decoration-color: #aaaaaa;
+      text-underline-offset: 0.2em;
+    }
+
+    .main-content a:hover {
+      text-decoration-color: currentColor;
+    }
+
+    .main-content h3,
+    .main-content p {
+      margin: 0;
+    }
+
+    .main-content h3,
+    .main-content b {
+      font-weight: 600;
+    }
+
+    .meta {
+      color: #666666;
+    }
+
+    /* Research */
+    .main-content .big {
+      font-family: "STIX Two Text", Georgia, serif;
+      font-size: 1.55rem;
+      line-height: 1.38;
+      letter-spacing: -0.01em;
+    }
+
+    .main-content .areas {
+      display: grid;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .areas li {
+      display: grid;
+      grid-template-columns: 17em 1fr;
+      gap: 0 24px;
+    }
+
+    /* Publications */
+    .main-content .pubs {
+      display: grid;
+      gap: 26px;
+    }
+
+    .main-content .pubs h3 {
+      font-family: "STIX Two Text", Georgia, serif;
+      font-weight: 500;
+      font-size: 1.35rem;
+      line-height: 1.35;
+    }
+
+    .main-content .pubs p {
+      margin-top: 4px;
+    }
+
+    .me {
+      font-weight: 600;
+    }
+
+    /* 연도 + 내용 목록 (Education, Presentations, Grants, Teaching) */
+    .main-content .rows {
+      display: grid;
+      gap: 10px;
+    }
+
+    .main-content .edu {
+      gap: 18px;
+    }
+
+    .rows li {
+      display: grid;
+      grid-template-columns: 105px minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    .rows time {
+      color: #666666;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .main-content .edu h3 {
+      font-size: 1.1rem;
     }
 
     /* -------------------------------------
@@ -233,6 +373,15 @@
             max-width: 100%;      /* 글자 상자가 모바일 화면 가로폭에 딱 맞게 조절 */
         }
 
+        .areas li {
+            grid-template-columns: 1fr;
+        }
+
+        .rows li {
+            grid-template-columns: 90px minmax(0, 1fr);
+            gap: 14px;
+        }
+
         /* 모바일에서 글자가 억지로 커지는 현상 방지 */
         body {
             -webkit-text-size-adjust: 100%;
@@ -297,7 +446,7 @@
       <div class="edu-date">Email: chanyoung.kim@snu.ac.kr</div>
       <div class="sidebar-links">
         <!-- 구글 스칼라 버튼 -->
-        <a href="https://scholar.google.com/citations?hl=en&user=vHa444wAAAAJ&view_op=list_works&authuser=1&gmla=AN_4Z" target="_blank">
+        <a href="https://scholar.google.com/citations?user=vHa444wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
           <!-- 학사모(Scholar) SVG 아이콘 -->
           <svg viewBox="0 0 640 512" xmlns="http://www.w3.org/2000/svg">
             <path d="M320 32l320 128-320 128L0 160 320 32zm0 304L128 252v120c0 38 78 76 192 76s192-38 192-76V252L320 336z"/>
@@ -312,145 +461,66 @@
           </svg>
           LinkedIn
         </a>
-
-        <!-- CV 버튼 -->
-        <a href="https://scholar.google.co.kr/citations?user=cfI_i_kAAAAJ&hl=en" target="_blank">
-          <!-- 문서(CV) SVG 아이콘 -->
-          <svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg">
-            <path d="M0 64C0 28.7 28.7 0 64 0H224V128c0 17.7 14.3 32 32 32H384V448c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V64zm384 64H256V0L384 128z"/>
-          </svg>
-          CV
-        </a>
       </div>
     </aside>
 
     <!-- 우측 메인 컨텐츠 -->
     <main class="main-content">
-      
-      <section>
-        <h2>Research Interests</h2>
-        <p>I am interested in applying <i>mathematical approaches</i> to <i>pioneering engineering challenges</i> of the future.</p>
-        <ul>
-          <li><b>Scientific Machine Learning</b>: Operator Learning, PINN</li>
-          <li><b>Quantum Computing for PDEs</b>: Quantum Machine Learning for PDEs, HHL, VQLS</li>
-          <li><b>Generative Models for Science</b>: Diffusion Models, VAE</li>
-          <!-- <li>(Future) Semiconductor, Robotics</li> -->
+
+      <section id="research"><h2>Research</h2>
+        <p class="big">I am interested in applying mathematical approaches to pioneering engineering challenges of the future.</p>
+        <ul class="areas">
+          <li><b>Scientific machine learning</b><span>Operator learning, PINN</span></li>
+          <li><b>Quantum computing for PDEs</b><span>Quantum machine learning for PDEs, HHL, VQLS</span></li>
+          <li><b>Generative models for science</b><span>Diffusion models, VAE</span></li>
         </ul>
       </section>
 
-      <section>
-        <h2>Education</h2>
-        <ul>
-          <li><i>(2026-Now) Ph.D., Seoul National University (SNU)</i>, Seoul, Korea
-            <ul>
-              <li>Major: Interdisciplinary Program in Artificial Intelligence (IPAI) </li>
-              <li>Advisor: 
-                <a href="https://www.youngjoonhong.com/"
-                style="color: black;">
-                Youngjoon Hong</a>
-            </li>
-              
-            </ul>
-          </li>
-          <li><i>(2024-2026) M.S., KAIST</i>, Daejeon, Korea
-            <ul>
-              <li>Major: Mathematical Sciences / Minor: Graduate School of Data Science</li>
-              <li>Advisor:
-                <a href="https://www.youngjoonhong.com/"
-                style="color: black;">
-                Youngjoon Hong</a>
-                (SNU) / 
-                <a href="https://haywse.github.io/"
-                style="color: black;">
-                Wooseok Ha </a>
-                (KAIST)</li>
-            </ul>
-          </li>
-          <li><i>(2020-2024) B.S., Sungkyunkwan University</i>, Suwon, Korea
-            <ul>
-              <li>Major: Mathematics (GPA: 4.12/4.5)</li>
-            </ul>
-          </li>
+      <section id="publications"><h2>Publications</h2>
+        <ul class="pubs">
+          <li><h3><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152295">Neural Quantum Spectral Operator Learning for Solving Partial Differential Equations</a></h3>
+            <p><span class="me">Chanyoung Kim</span>, Myeonghwan Seong, Kim Yujin, Daniel K. Park, and Youngjoon Hong</p><p class="meta">NeurIPS 2026</p></li>
+          <li><h3><a href="https://www.nature.com/articles/s41524-024-01430-3">Simple arithmetic operation in latent space can generate a novel three-dimensional graph metamaterials</a></h3>
+            <p>Namjung Kim, Dongseok Lee, <span class="me">Chanyoung Kim</span>, Dosung Lee, and Youngjoon Hong</p><p class="meta">npj Computational Materials 10, 236 (2024)</p></li>
         </ul>
       </section>
 
-      <section>
-        <h2>Publications</h2>
-        <!-- <p><b>Under review:</b></p> -->
-         
-        <p><b>Accepted:</b></p>
-        <ul>
-          <li>
-            <u>Chanyoung Kim</u>, Myeonghwan Seong, Kim Yujin, Daniel K. Park, and Youngjoon Hong
-            <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152295"
-                style="color: black;">
-            <i>
-              Neural Quantum Spectral Operator Learning for Solving Partial Differential Equations.
-            </i>
-            </i></a>
-            NeurIPS (2026).
-          </li>
-        </ul>
-        <ul>
-          <li>
-            Namjung Kim, Dongseok Lee, <u>Chanyoung Kim</u>, Dosung Lee, and Youngjoon Hong,
-            <a href="https://www.nature.com/articles/s41524-024-01430-3"
-                style="color: black;">
-            <i>
-            Simple arithmetic operation in latent space can generate a novel three-dimensional graph metamaterials.
-          </i></a>
-            npj Comput Mater 10, 236 (2024).
-          </li>
-        </ul>
-        <p>*: equal contribution</p>
-      </section>
-
-      <section>
-        <h2>Presentations</h2>
-        2026 Fall ~ (Ph.D.)
-        <ul>
-            <li><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152295"
-                  style="color: black;">
-            <i>2026 NeurIPS, Sydney (Poster)</i></a></li>
-            <li><a href="https://math.skku.edu/math/community/seminar.do?mode=view&articleNo=228374&article.offset=0&articleLimit=10"
-                  style="color: black;">
-            <i>2026 Seminar of Mathematical Department of SKKU (Oral)</i></a></li>
-            <li>2026 KSIAM Fall Conference, Jeju (Poster)</li>
-            <li>2026 KSIAM A3 Foresight Workshop, Deajeon (Poster)</li>
-        </ul>
-        2024 ~ 2025 (M.S.)
-        <ul>
-          <li>2025 Quantum Techniques in Machine Learning, Singapore (Poster)</li>
-          <li>2025 KAIST Math Graduate Student (KMGS) Seminar, Deajeon (Oral)</li>
-          <li>2024 KSIAM Spring Conference (Poster)</li>
+      <section id="education"><h2>Education</h2>
+        <ul class="rows edu">
+          <li><time>2026–now</time><div><h3>Ph.D., Seoul National University</h3><p>Interdisciplinary Program in Artificial Intelligence. Advisor: <a href="https://www.youngjoonhong.com/">Youngjoon Hong</a></p></div></li>
+          <li><time>2024–2026</time><div><h3>M.S., KAIST</h3><p>Mathematical Sciences, minor in the Graduate School of Data Science. Advisors: <a href="https://www.youngjoonhong.com/">Youngjoon Hong</a> (SNU) and <a href="https://haywse.github.io/">Wooseok Ha</a> (KAIST)</p></div></li>
+          <li><time>2020–2024</time><div><h3>B.S., Sungkyunkwan University</h3><p>Mathematics (GPA 4.12/4.5)</p></div></li>
         </ul>
       </section>
 
-      <section>
-        <h2>Grants and Scholarships</h2>
-        <ul>
-          <li>2026 SNI AI Fellowship (Sept. 2026 - )</li>
-          <li>2024 NRF Next Generation Researchers Support Program (Sept. 2024 - Aug. 2025)</li>
-          <li>Government-Funded TA Scholarships, KAIST (Feb. 2024 - Now)</li>
+      <section id="talks"><h2>Presentations</h2>
+        <ul class="rows">
+          <li><time>2026</time><div><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/152295">NeurIPS, Sydney</a> <span class="meta">(poster)</span></div></li>
+          <li><time>2026</time><div><a href="https://math.skku.edu/math/community/seminar.do?mode=view&amp;articleNo=228374&amp;article.offset=0&amp;articleLimit=10">Seminar of the Mathematics Department, SKKU</a> <span class="meta">(oral)</span></div></li>
+          <li><time>2026</time><div>KSIAM Fall Conference, Jeju <span class="meta">(poster)</span></div></li>
+          <li><time>2026</time><div>KSIAM A3 Foresight Workshop, Daejeon <span class="meta">(poster)</span></div></li>
+          <li><time>2025</time><div>Quantum Techniques in Machine Learning, Singapore <span class="meta">(poster)</span></div></li>
+          <li><time>2025</time><div>KAIST Math Graduate Student (KMGS) Seminar, Daejeon <span class="meta">(oral)</span></div></li>
+          <li><time>2024</time><div>KSIAM Spring Conference <span class="meta">(poster)</span></div></li>
         </ul>
       </section>
 
-      <section>
-        <h2>Teaching Experience</h2>
-        <ul>
-          <li>2025 Winter MLSC Lab URP program</li>
-            <!-- <ul>
-              <li>Leading an URP program (Student: Dongkwang Kim, Hyeonuk Jang, Ilha Park.)</li>
-            </ul> -->
-          <li>2025 KMS-NIMS Artificial Intelligence Summer School (TA)</li>
-          <li>2025 YMC Teaching Assistant</li>
-          <li>KAIST TA Scholarships
-            <ul>
-              <li>HPC Administrator (Fall 2024 - Spring 2026)</li>
-              <li>MAS110: Linear Algebra for Data Science (Fall 2024)</li>
-              <li>MAS250: Probability and Statistics (Spring 2024)</li>
-            </ul>
-          </li>
+      <section id="grants"><h2>Grants and scholarships</h2>
+        <ul class="rows">
+          <li><time>2026–</time><div>SNU AI Fellowship</div></li>
+          <li><time>2024–2025</time><div>NRF Next Generation Researchers Support Program</div></li>
+          <li><time>2024–2025</time><div>Government-Funded TA Scholarships, KAIST</div></li>
+        </ul>
+      </section>
+
+      <section id="teaching"><h2>Teaching</h2>
+        <ul class="rows">
+          <li><time>2025</time><div>MLSC Lab URP program (winter)</div></li>
+          <li><time>2025</time><div>KMS-NIMS Artificial Intelligence Summer School, TA</div></li>
+          <li><time>2025</time><div>YMC, teaching assistant</div></li>
+          <li><time>2024–2026</time><div>HPC administrator, KAIST</div></li>
+          <li><time>2024</time><div>MAS110 Linear Algebra for Data Science, KAIST (fall)</div></li>
+          <li><time>2024</time><div>MAS250 Probability and Statistics, KAIST (spring)</div></li>
         </ul>
       </section>
 
