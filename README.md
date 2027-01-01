@@ -61,7 +61,6 @@ URL: https://chanyoung4math.github.io/
 
 - **2025:** MLSC Lab URP program, Winter 2025 (leading the program)
 - **2025:** KMS-NIMS Artificial Intelligence Summer School (TA)
-- **2025:** YMC Teaching Assistant
 - **2024–2025:** HPC Administrator, KAIST (KAIST TA Scholarships, from Fall 2024)
 - **2024:** MAS110: Linear Algebra for Data Science, KAIST (KAIST TA Scholarships, Fall 2024)
 - **2024:** MAS250: Probability and Statistics, KAIST (KAIST TA Scholarships, Spring 2024)
