@@ -23,14 +23,14 @@ URL: https://chanyoung4math.github.io/
 
 ## Education
 
-- **2026–now: Ph.D., Seoul National University (SNU), Seoul, Korea**<br>
-  Major: Interdisciplinary Program in Artificial Intelligence (IPAI)<br>
+- **2026–now: Ph.D., [Seoul National University (SNU)](https://en.snu.ac.kr/index.html), Seoul, Korea**<br>
+  Major: [Interdisciplinary Program in Artificial Intelligence (IPAI)](https://gsai.snu.ac.kr/en/)<br>
   Advisor: [Youngjoon Hong](https://www.youngjoonhong.com/)
-- **2024–2026: M.S., KAIST, Daejeon, Korea**<br>
-  Major: Mathematical Sciences / Minor: Graduate School of Data Science<br>
+- **2024–2026: M.S., [KAIST](https://www.kaist.ac.kr/en/), Daejeon, Korea**<br>
+  Major: [Mathematical Sciences](https://mathsci.kaist.ac.kr/en/) / Minor: Graduate School of Data Science<br>
   Advisors: [Youngjoon Hong](https://www.youngjoonhong.com/) (SNU) / [Wooseok Ha](https://haywse.github.io/) (KAIST)
-- **2020–2023: B.S., Sungkyunkwan University, Suwon, Korea**<br>
-  Major: Mathematics (GPA: 4.12/4.5)<br>
+- **2020–2023: B.S., [Sungkyunkwan University](https://www.skku.edu/eng/index.do), Suwon, Korea**<br>
+  Major: [Mathematics](https://math.skku.edu/math/index.do) (GPA: 4.12/4.5)<br>
   Early Graduation, Magna Cum Laude
 
 ## Presentations
